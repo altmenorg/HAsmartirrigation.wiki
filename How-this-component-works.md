@@ -23,11 +23,10 @@ The following definitions are used in this component:
 ### Calculating Base Schedule Index
 The Base Schedule Index (BSI) is the number of seconds the irrigation needs to run to compensate for the highest reference evapotranspiration value provided. This is a static value based on the user input, calculated once at setup.
 It is defined as:
-![](images/bsi.png?raw=true)
+![](https://raw.githubusercontent.com/jeroenterheerdt/HAsmartirrigation/master/images/bsi.png)
 
 ### Calculating Adjusted Run Time
 The Adjusted Run Time (ART) is the number of seconds the irrigation needs to run to compensate for moisture lost that is not compensated by rain or snow. It is defined as:
-
-![](images/art.png?raw=true)
+![](https://raw.githubusercontent.com/jeroenterheerdt/HAsmartirrigation/master/images/art.png)
 
 Evapotranspiration is calculated using the Penman - Monteith method. More details are in [Allen RG, Pereira LS, Raes D, Smith M (1998) Crop evapotranspiration](http://www.fao.org/3/X0490E/x0490e00.htm). This component uses the [PyETo module to calculate the fao56 evapotranspiration value](https://pyeto.readthedocs.io/en/latest/fao56_penman_monteith.html).
