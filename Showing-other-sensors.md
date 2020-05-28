@@ -7,8 +7,10 @@ sensor:
       friendly_name: Smart Irrigation Netto Precipitation (updated hourly)
       value_template: "{{state_attr('sensor.smart_irrigation_hourly_adjusted_run_time','netto_precipitation')}}"
       icon_template: "mdi:sprinkler-variant"
+      unit_of_measurement: 'mm' # or inch if you're so inclined
     smart_irrigation_bucket:
       friendly_name: Smart Irrigation Bucket
       value_template: "{{state_attr('sensor.smart_irrigation_daily_adjusted_run_time','bucket')}}"
       icon_template: "mdi:sprinkler-variant"
+      unit_of_measurement: 'mm' # or inch if you're so inclined
 ```
