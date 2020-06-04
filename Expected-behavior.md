@@ -2,7 +2,31 @@ This page provides insight into how this component should behave in certain weat
 
 The scenario is as follows - we will look at several days, the precipitation and evapotranspiration for those days, the effects on the various calculations that this component makes and whether or not irrigation should be triggered. Note the values for precipitation and evapotranspiration are made up and are not representative of any real-life situation.
 
+## Initialization
 Initially, the `bucket=0`, so the `daily adjusted run time (ART)=0` as well.
+
+## Day 1
+* Weather type: ![Partly Cloudy](https://github.com/jeroenterheerdt/HAsmartirrigation/blob/master/images/partlycloudy.png)
+* Precipitation: `0.5`
+* Evapotranspiration: `0.1`
+* Netto precipitation: `0.5 - 0.1 = 0.4`
+* Bucket during the day: `0`
+* Daily ART during the day: `0`
+* Bucket after update: `0 + 0.4 = 0.4`
+* Daily ART after update: `0`
+* Irrigation required: No
+
+## Day 1
+* Weather type: ![Sunny](https://github.com/jeroenterheerdt/HAsmartirrigation/blob/master/images/sunny.png)
+* Precipitation: `0.5`
+* Evapotranspiration: `0.1`
+* Netto precipitation: `0.5 - 0.1 = 0.4`
+* Bucket during the day: `0`
+* Daily ART during the day: `0`
+* Bucket after update: `0 + 0.4 = 0.4`
+* Daily ART after update: `0`
+* Irrigation required: No
+
 
 |Day|Weather type|Precipitation|Evapotranspiration|Netto Precipitation (=`precipitation` - `evapotranspiration`)|Bucket during the day|Daily Adjusted Run Time during the day|Bucket after update (11 PM by default) (=`bucket` during the day + `netto precipitation`|Daily Adjusted Run Time after update (11 PM by default)|Irrigation required|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
