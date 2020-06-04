@@ -5,7 +5,17 @@ The scenario is as follows - we will look at several days, the precipitation and
 ## Initialization
 Initially, the `bucket=0`, so the `daily adjusted run time (ART)=0` as well.
 
-|Day|Precipitation|Evapotranspiration|Netto Precipitation (=`precipitation` - `evapotranspiration`)|Bucket during the day|Daily Adjusted Run Time during the day (seconds)|Bucket after update (=`bucket` during the day + `netto precipitation`|Daily Adjusted Run Time after update (seconds)|Irrigation required|
+## Variables
+* `P`: Precipitation
+* `Et`:Evapotranspiration
+* `Np` = Netto Precipitation (`=P-Et`)
+* `B` = Bucket during the day
+* `D` = Daily Adjusted Run Time
+* `Bu` = Bucket after update (`=B+Np`)
+* `Du` = Daily Adjusted Run Time after update (seconds)`
+
+## Example scenario
+|Day|`P`|`Et`|`Np`|`B`|`D`|`Bu`|`Du`|Irrigation required|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |1|`0.5`|`0.1`|`0.4`|`0`|`0`|`0.4`|`0`|No|
 |2|`0`|`0.6`|`-0.6`|`0.40`|`0`|`-0.2`|`180`|Yes - bucket should be reset afterwards|
