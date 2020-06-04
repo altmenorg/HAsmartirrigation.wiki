@@ -4,6 +4,12 @@ The scenario is as follows - we will look at several days, the precipitation and
 
 Initially, the `bucket=0`, so the `daily adjusted run time (ART)=0` as well.
 
-|Day|Weather type|Precipitation|Evapotranspiration|Netto Precipitation (=precipitation - evapotranspiration)|Bucket during the day|Daily Adjusted Run Time during the day|Bucket after update (11 PM by default)|Daily Adjusted Run Time after update (11 PM by default)Irrigation required|
-|---|---|---|---|---|---|---|---|---|---|
-|1|Partly cloudy|0.50|0.10|0.40|0|0|0.40|0|No|
+|Day|Weather type|Precipitation|Evapotranspiration|Netto Precipitation (=`precipitation` - `evapotranspiration`)|Bucket during the day|Daily Adjusted Run Time during the day|Bucket after update (11 PM by default) (=`bucket` during the day + `netto precipitation`|Daily Adjusted Run Time after update (11 PM by default)|Irrigation required|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|1|![Partly Cloudy](https://github.com/jeroenterheerdt/HAsmartirrigation/blob/master/images/partlycloudy.png)|`0.5`|`0.1`|`0.5 - 0.1 = 0.4`|`0`|`0`|`0 + 0.4 = 0.4`|`0`|No|
+|2|![Sunny](https://github.com/jeroenterheerdt/HAsmartirrigation/blob/master/images/sunny.png)|`0`|`0.6`|`0 - 0.6 = -0.6`|`0.40`|`0`|`0.4 + -0.6 =- 0.2`|`180` seconds (3 minutes)|Yes - bucket should be reset afterwards|
+|3|![Rainy](https://github.com/jeroenterheerdt/HAsmartirrigation/blob/master/images/rainy.png)|`1`|`0.2`|`1 - 0.2 = 0.8`|`0` (reset after irrigation the day before)|`0`|`0 + 0.8 = 0.8`|`0`|No|
+|4|![Partly Cloudy](https://github.com/jeroenterheerdt/HAsmartirrigation/blob/master/images/partlycloudy.png)|`0.2`|`0.4`|`0.2 - 0.4= -0.2`|`0.8`|`0`|`-0.8 + -0.2 = 0.6`|`0`|No|
+|5|![Sunny](https://github.com/jeroenterheerdt/HAsmartirrigation/blob/master/images/sunny.png)|`0`|`1.5`|`0 - 1.5 = -1.5`|`0.6`|`0`|`0.6 + -1.5 = -0.9`|`600` seconds (10 minutes)|Yes - bucket should be reset afterwards|
+|6|![Sunny](https://github.com/jeroenterheerdt/HAsmartirrigation/blob/master/images/sunny.png)|`0`|`0.4`|`0 - 0.4 = -0.4`|`0` (reset after irrigation the day before)|`0`|`0 + -0.4 = -0.4`|`300` seconds (5 minutes)|Yes - bucket should be reset afterwards|
+|7|![Partly Cloudy](https://github.com/jeroenterheerdt/HAsmartirrigation/blob/master/images/partlycloudy.png)|`0.5`|`0.2`|`0.5 - 0.2 = 0.3`|`0` (reset after irrigation the day before)|`0`|`0 + 0.3 = 0.3`|`0`|No|
