@@ -7,8 +7,8 @@ When in mode 2) (Full Sensors) or 3) (Mixed) the following measurements and unit
 
 - Precipitation (rain/snow) in mm or inch.
 - Temperature in degrees C or F.
-- Maximum temperature in degrees C or F.
-- Minimum temperature in degrees C or F.
+- Maximum temperature in degrees C or F. If you do not have this information, you can use the [Daily Sensor (custom component by the same author)](https://github.com/jeroenterheerdt/HADailySensor) to provide this.
+- Minimum temperature in degrees C or F. If you do not have this information, you can use the [Daily Sensor (custom component by the same author)](https://github.com/jeroenterheerdt/HADailySensor) to provide this.
 - Dewpoint in degrees C or F.
 - Humidity in %.
 - Pressure in mbar, hPa or psi.
