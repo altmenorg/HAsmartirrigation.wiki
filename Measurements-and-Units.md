@@ -6,7 +6,7 @@ The component can operate in three modes:
 
 When in mode 2) (Full Sensors), 3) (Mixed) or 4) (Not calculating) the following measurements and units are expected. Keep in mind that the component will expect units to match your Home Assistant configuration (imperial vs metric system).
 
-- Precipitation (rain/snow) in mm or inch.
+- Precipitation (rain/snow) in mm or inch. When using a sensor, note that this needs to be a cumulative daily sensor.
 - Temperature in degrees C or F.
 - Maximum temperature in degrees C or F. If you do not have this information, you can use the [Daily Sensor (custom component by the same author)](https://github.com/jeroenterheerdt/HADailySensor) to provide this.
 - Minimum temperature in degrees C or F. If you do not have this information, you can use the [Daily Sensor (custom component by the same author)](https://github.com/jeroenterheerdt/HADailySensor) to provide this.
@@ -15,5 +15,5 @@ When in mode 2) (Full Sensors), 3) (Mixed) or 4) (Not calculating) the following
 - Pressure in mbar, hPa or psi.
 - Wind speed in km/h or mile/h.
 - Solar radiation in W/m2 or W/sq ft
-- Evapotranspiration in mm or inch.
+- Evapotranspiration in mm or inch. Note that this needs to be a cumulative daily sensor.
 
