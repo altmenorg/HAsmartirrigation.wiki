@@ -1,0 +1,6 @@
+This component requires wind speed to be measured at 2 meters (6' 6 3/4") height. If using the Open Weather map mode the component automatically takes care of this, but it is important to note when you use your own sensors (for example from your own weatherstation or another service). While it is common to take measurement at 2 meters above ground, this is not always the case.
+If you measurement is not 2 meters above ground you must convert it before passing it into this component by using this formula:
+
+![](https://github.com/jeroenterheerdt/HAsmartirrigation/blob/master/images/ws2m.PNG?raw=true)
+
+Note that the wind speed measurement is expected to be either in km/h (if using the metric system) or in miles/h (if using the imperial system), but the height parameter (H) has to be specified in **meters**.
