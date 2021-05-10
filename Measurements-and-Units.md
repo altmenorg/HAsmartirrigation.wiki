@@ -13,7 +13,7 @@ When in mode 2) (Full Sensors), 3) (Mixed) or 4) (Not calculating) the following
 - Dewpoint in degrees C or F.
 - Humidity in %.
 - Pressure in mbar, hPa or psi.
-- Wind speed in km/h or mile/h.
+- Wind speed in km/h or mile/h, measured at 2 meters above ground (approx. 6' 6 3/4"). If your measurement is not at 2 meters above ground, convert it using [this formula](https://github.com/jeroenterheerdt/HAsmartirrigation/wiki/Converting-Wind-speed-to-wind-speed-at-2m-height). 
 - Solar radiation in W/m2 or W/sq ft
 - Evapotranspiration in mm or inch. Note that this needs to be a cumulative daily sensor.
 
