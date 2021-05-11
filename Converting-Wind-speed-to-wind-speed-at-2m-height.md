@@ -4,3 +4,13 @@ If you measurement is not 2 meters above ground you must convert it before passi
 ![](https://github.com/jeroenterheerdt/HAsmartirrigation/blob/master/images/ws2m.PNG?raw=true)
 
 Note that the wind speed measurement is expected to be either in km/h (if using the metric system) or in miles/h (if using the imperial system), but the height parameter (H) has to be specified in **meters**.
+
+In Home Assistant you can leverage the following template sensor:
+```yaml
+sensor:
+  - platform: template
+    sensors:
+      wind_at_2m:
+        friendly_name: Wind Speed at 2m
+        value_template: "{{states('sensor.weatherstation_wind_anemometer')|float()*(4.87/log((67.8*2)-5.42))}}"
+```
