@@ -12,5 +12,5 @@ sensor:
     sensors:
       wind_at_2m:
         friendly_name: Wind Speed at 2m
-        value_template: "{{states('sensor.weatherstation_wind_anemometer')|float()*(4.87/log((67.8*2)-5.42))}}"
+        value_template: "{{states('[name of your wind speed sensor (WSmeasured]')|float()*(4.87/log((67.8*[height the wind speed was measured on in meters (H)])-5.42))}}"
 ```
