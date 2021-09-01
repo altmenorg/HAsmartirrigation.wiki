@@ -1,0 +1,3 @@
+As an alternative or replacement for the World Water & Climate Institute Atlas, please use the following country-specific sources. Please reach out to add your country!
+### Germany
+The data can be found here in 1/10mm: https://opendata.dwd.de/climate_environment/CDC/derived_germany/soil/multi_annual/mean_91-10/derived_germany_soil_multi_annual_mean_91-10_VGLS.txt (real evapotranspiration over grass and loamy sand). Before entering this data, the data has to be divided by 10 to have the mm values.
