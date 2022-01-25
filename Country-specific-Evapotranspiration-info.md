@@ -10,3 +10,11 @@ https://donneespubliques.meteofrance.fr/?fond=produit&id_produit=117&id_rubrique
 ### Germany
 The data can be found here in 1/10mm: https://opendata.dwd.de/climate_environment/CDC/derived_germany/soil/multi_annual/mean_91-10/derived_germany_soil_multi_annual_mean_91-10_VGLS.txt (real evapotranspiration over grass and loamy sand). Before entering this data, the data has to be divided by 10 to have the mm values.
 
+### New Zealand
+Data can be found at the National Institute of Water and Atmospheric Research (NIWA), National Climate Database. https://cliflo.niwa.co.nz/
+Register for an account first https://cliflo.niwa.co.nz/pls/niwp/wh.do_help?id=sub_join
+Use the Database Query form https://cliflo.niwa.co.nz/pls/niwp/wgenf.genform1
+Select "Statistics Calculated from Observations", "Monthly Statistics", "Evaporation and PET". Then "Penman" potential evapo-transpiration. Then Add.
+Next choose a station which is closest to your location has lots of sensors (Rain, Wind, Sun, Temp), then start/end dates.
+Download the data.
+This provides the total for the month and I believe Smart Irrigation requires the daily average for the month. So next divide the monthly values by the number of days in each month.
