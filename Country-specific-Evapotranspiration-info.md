@@ -10,6 +10,9 @@ https://donneespubliques.meteofrance.fr/?fond=produit&id_produit=117&id_rubrique
 ### Germany
 The data can be found here in 1/10mm: https://opendata.dwd.de/climate_environment/CDC/derived_germany/soil/multi_annual/mean_91-10/derived_germany_soil_multi_annual_mean_91-10_VGLS.txt (real evapotranspiration over grass and loamy sand). Before entering this data, the data has to be divided by 10 to have the mm values.
 
+### Latvia
+Here's a paper that lists ET data for Latvia: https://www.geo.lu.lv/fileadmin/user_upload/LU.LV/Apaksvietnes/Fakultates/www.gzzf.lu.lv/Folia_Geographica/FG_raksti_2004/2004Geografiskie_raksti_XII_2.pdf, although it's on the monthly level, so you will need to divide it by 30.
+
 ### New Zealand
 Data can be found at the National Institute of Water and Atmospheric Research (NIWA), National Climate Database. https://cliflo.niwa.co.nz/
 Register for an account first https://cliflo.niwa.co.nz/pls/niwp/wh.do_help?id=sub_join
