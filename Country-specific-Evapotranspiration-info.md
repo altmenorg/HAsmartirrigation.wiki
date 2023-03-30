@@ -24,3 +24,7 @@ Select "Statistics Calculated from Observations", "Monthly Statistics", "Evapora
 Next choose a station which is closest to your location has lots of sensors (Rain, Wind, Sun, Temp), then start/end dates.
 Download the data.
 This provides the total for the month and I believe Smart Irrigation requires the daily average for the month. So next divide the monthly values by the number of days in each month.
+
+### Portugal
+
+[https://api.ipma.pt/open-data/observation/climate/evapotranspiration/](https://api.ipma.pt/open-data/observation/climate/evapotranspiration/)
