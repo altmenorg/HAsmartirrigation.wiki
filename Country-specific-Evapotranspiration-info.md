@@ -16,6 +16,17 @@ https://ims.gov.il/en/evaporation
 ### Latvia
 Here's a paper that lists ET data for Latvia: https://www.geo.lu.lv/fileadmin/user_upload/LU.LV/Apaksvietnes/Fakultates/www.gzzf.lu.lv/Folia_Geographica/FG_raksti_2004/2004Geografiskie_raksti_XII_2.pdf, although it's on the monthly level, so you will need to divide it by 30.
 
+### the Netherlands
+Reference evaporation values for 14 stations in the Netherlands can be found at the link below. The file contains evaporation values from January 1981 till December 2010. You can use the data to calculate average values based on your preference, e.g. most recent average (2010), average over the last x years or average over the period 1981 - 2010. The data is provided by the KNMI:
+
+https://dataplatform.knmi.nl/nl/dataset/knmi14-referentieverdamping-3-2
+
+[KNMI14____ref_evmk___19810101-20101231_v3.2.txt](https://github.com/jeroenterheerdt/HAsmartirrigation/files/9144172/KNMI14____ref_evmk___19810101-20101231_v3.2.txt)
+
+You can also find it here, in case the file gets taken down: [list_dx.txt](https://github.com/jeroenterheerdt/HAsmartirrigation/files/9144173/list_dx.txt)
+
+The 14 weather stations in the data can be identified through their GPS coordinates. Use Google Maps or the attached list_dx.txt to find the one closest to your home.
+
 ### New Zealand
 Data can be found at the National Institute of Water and Atmospheric Research (NIWA), National Climate Database. https://cliflo.niwa.co.nz/
 Register for an account first https://cliflo.niwa.co.nz/pls/niwp/wh.do_help?id=sub_join
