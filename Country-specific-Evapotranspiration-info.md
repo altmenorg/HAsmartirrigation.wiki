@@ -36,6 +36,8 @@ Next choose a station which is closest to your location has lots of sensors (Rai
 Download the data.
 This provides the total for the month and I believe Smart Irrigation requires the daily average for the month. So next divide the monthly values by the number of days in each month.
 
+### Poland
+[https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://journals.umcs.pl/b/article/download/14307/10395&ved=2ahUKEwjiqNDE36WAAxVJBhAIHZ0hCbYQFnoECBAQAQ&usg=AOvVaw1StPjzOK_JQfrXA1aioG9E](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://journals.umcs.pl/b/article/download/14307/10395&ved=2ahUKEwjiqNDE36WAAxVJBhAIHZ0hCbYQFnoECBAQAQ&usg=AOvVaw1StPjzOK_JQfrXA1aioG9E). Divide values by 30 since this is monthly data.
 ### Portugal
 
 [https://api.ipma.pt/open-data/observation/climate/evapotranspiration/](https://api.ipma.pt/open-data/observation/climate/evapotranspiration/)
