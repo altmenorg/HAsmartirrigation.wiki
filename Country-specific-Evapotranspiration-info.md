@@ -1,4 +1,6 @@
-As an alternative or replacement for the World Water & Climate Institute Atlas, please use the following country-specific sources. Please reach out to add your country!
+This is outdated info as V2 does not require Evapotranspiration info any more.
+However, we're still keeping this around in case anyone needs it for some other purpose.
+
 ### Australia
 The Australian Bureau of Meteorology average and monthly evapotranspiration data grid provides evapotranspiration data: http://www.bom.gov.au/jsp/ncc/climate_averages/evapotranspiration/index.jsp?maptype=1&period=an#maps.
 Potential options from this tool include 'Areal Actual', 'Areal Potential', and 'Point Potential' and I haven't read up enough to know what the best would be to recommend for use here. Based on the small synopsis on the page it seems like 'Areal Actual' would be the most appropriate.
