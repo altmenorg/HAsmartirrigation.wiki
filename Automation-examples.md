@@ -25,6 +25,8 @@ Here is an example automation that run everyday at 6 AM local time. It checks if
     service: switch.turn_off
   - data: {}
     service: smart_irrigation.reset_bucket
+    target:
+      entity_id: sensor.smart_irrigation_[zone_name]
 ```
 
 #### Example automation 2: one valve, irrigation depending on work day sensor
@@ -64,6 +66,8 @@ condition:
     service: switch.turn_off
   - data: {}
     service: smart_irrigation.reset_bucket
+    target:
+      entity_id: sensor.smart_irrigation_[zone_name]
 ```
 
 #### Example automation 3: two valves, irrigation depending on work day sensor
@@ -111,9 +115,14 @@ condition:
     service: switch.turn_off
   - data: {}
     service: smart_irrigation.reset_bucket
+    target:
+      entity_id: sensor.smart_irrigation_[zone_name]
 ```
 
 #### Example automation 4: one valve, with extra check on today's forecast to avoid over-irrigation
+
+++ This example doesn't work in this way in v2.0 (>= 2023.9.1). A new one will b coming soon. **
+
 Here is an example automation that runs at 4 AM local time. As above, it checks if *both* `sensor.smart_irrigation_[zone_name]` and `sensor.smart_irrigation_hourly_adjusted_run_time` are above 0 and if it is it turns on `switch.irrigation_tap1`, waits the number of seconds as indicated by `sensor.smart_irrigation_[zone_name]` and then turns off `switch.irrigation_tap1`. Finally, it resets the bucket by calling the `smart_irrigation.reset_bucket` service.
 The extra check that `sensor.smart_irrigation_hourly_adjusted_run_time` is above 0 does not only take into account yesterdays run time, but also the most recent value for today. This will cover for the situation where yesterday triggered irrigation because it was a dry day, but today is expected to be a wet day. In that cause irrigating might be overdoing it.
 With this extra check this situation is avoided.
