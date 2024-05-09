@@ -162,3 +162,5 @@ With this extra check this situation is avoided.
   - data: {}
     service: smart_irrigation.reset_bucket
 ```
+
+Also, see [this discussion](https://github.com/jeroenterheerdt/HAsmartirrigation/discussions/361) for how to use a timer helper to implement the delay.
