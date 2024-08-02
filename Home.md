@@ -1,5 +1,5 @@
 Welcome to the HAsmartirrigation wiki!
 
-For v2.0 (version 2023.X.X) see [v2.0](https://github.com/jeroenterheerdt/HAsmartirrigation/wiki/v2.0-getting-started-info)
+This has moved to our docs site: https://jeroenterheerdt.github.io/HAsmartirrigation.
 
-Please refer to the [readme](https://github.com/jeroenterheerdt/HAsmartirrigation/blob/master/README.md) first, other pages are available in the sidebar on the right.
+There is only one old page here related to country specific ET info which is only for older versions (V1 == v0.0.X) and not needed for V2 (v202X.X.X).
